@@ -162,10 +162,8 @@ navMobile.querySelectorAll('a').forEach((link) => {
 });
 
 
-/* ===== Elemento Criativo: Faíscas Vermelhas no Cursor ===== */
+/* ===== Elemento Criativo: Faíscas no Cursor ===== */
 /*
-  Quando o mouse se move, faíscas em vermelho/laranja/branco surgem,
-  disparam em arco com gravidade e desvanecem — estética Skol Beats.
 */
 const canvas = document.getElementById('petal-canvas');
 const ctx    = canvas.getContext('2d');
@@ -177,8 +175,8 @@ function resizeCanvas() {
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 
-// Paleta de faíscas: vermelho elétrico, laranja, branco quente
-const SPARK_COLORS = ['#FF0A14', '#FF4422', '#FF8800', '#FFCC00', '#FFFFFF'];
+// Paleta de faíscas: branco e cinzas
+const SPARK_COLORS = ['#FFFFFF', '#DDDDDD', '#BBBBBB', '#999999', '#EEEEEE'];
 
 class Spark {
   constructor(x, y) {
@@ -302,7 +300,6 @@ loop();
       `margin-left:${-R}px`,
       `margin-top:${-R}px`,
       `transform:rotateY(${angle}deg)`,
-      `border-color:rgba(232,0,10,0.35)`,
     ].join(';');
     wrapper.appendChild(ring);
   });

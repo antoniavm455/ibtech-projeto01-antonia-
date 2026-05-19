@@ -1,19 +1,19 @@
-/* ===== Variables — Skol Beats Vermelha ===== */
+/* ===== Variables — Preto & Branco ===== */
 :root {
-  /* Paleta escura: preto profundo + vermelho elétrico */
+  /* Paleta escura: preto profundo + branco */
   --clr-bg:           #060606;
-  --clr-surface:      #0E0505;
-  --clr-border:       #350000;
-  --clr-accent:       #E8000A;
-  --clr-accent-dim:   #AA0008;
-  --clr-accent-soft:  #3D0000;
+  --clr-surface:      #0E0E0E;
+  --clr-border:       #2A2A2A;
+  --clr-accent:       #FFFFFF;
+  --clr-accent-dim:   #CCCCCC;
+  --clr-accent-soft:  #1A1A1A;
   --clr-text:         #F5F5F5;
-  --clr-text-muted:   #AA8888;
+  --clr-text-muted:   #888888;
   --clr-white:        #060606;
 
-  --glow:      0 0 18px rgba(232, 0, 10, 0.55), 0 0 40px rgba(232, 0, 10, 0.18);
-  --glow-sm:   0 0 8px  rgba(232, 0, 10, 0.65);
-  --glow-text: 0 0 22px rgba(232, 0, 10, 0.45);
+  --glow:      0 0 18px rgba(255, 255, 255, 0.25), 0 0 40px rgba(255, 255, 255, 0.08);
+  --glow-sm:   0 0 8px  rgba(255, 255, 255, 0.30);
+  --glow-text: 0 0 22px rgba(255, 255, 255, 0.20);
 
   /* Tipografia */
   --ff-display: 'Bebas Neue', Impact, sans-serif;
@@ -44,20 +44,20 @@
   --transition: 200ms ease;
 }
 
-/* Tema claro — vermelho sobre branco sujo */
+/* Tema claro — preto sobre branco */
 [data-theme="light"] {
-  --clr-bg:          #FAF0F0;
-  --clr-surface:     #F0DADA;
-  --clr-border:      #DDAAAA;
-  --clr-accent:      #CC0008;
-  --clr-accent-dim:  #990005;
-  --clr-accent-soft: #FAD5D5;
-  --clr-text:        #150000;
-  --clr-text-muted:  #7A3333;
-  --clr-white:       #FAF0F0;
-  --glow:      0 4px 20px rgba(204, 0, 8, 0.22);
-  --glow-sm:   0 2px 8px  rgba(204, 0, 8, 0.28);
-  --glow-text: 0 2px 12px rgba(204, 0, 8, 0.18);
+  --clr-bg:          #FAFAFA;
+  --clr-surface:     #F0F0F0;
+  --clr-border:      #DDDDDD;
+  --clr-accent:      #000000;
+  --clr-accent-dim:  #333333;
+  --clr-accent-soft: #E8E8E8;
+  --clr-text:        #0A0A0A;
+  --clr-text-muted:  #666666;
+  --clr-white:       #FAFAFA;
+  --glow:      0 4px 20px rgba(0, 0, 0, 0.15);
+  --glow-sm:   0 2px 8px  rgba(0, 0, 0, 0.20);
+  --glow-text: 0 2px 12px rgba(0, 0, 0, 0.12);
 }
 
 /* ===== Reset ===== */
@@ -120,7 +120,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   position: sticky;
   top: 0;
   z-index: 200;
-  background-color: rgba(6, 6, 6, 0.88);
+  background-color: rgba(6, 6, 6, 0.90);
   border-bottom: 1px solid var(--clr-border);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -128,7 +128,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
 }
 
 [data-theme="light"] .nav {
-  background-color: rgba(250, 240, 240, 0.9);
+  background-color: rgba(250, 250, 250, 0.92);
 }
 
 .nav__inner {
@@ -315,7 +315,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   left: -200px;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(232, 0, 10, 0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.06) 0%, transparent 70%);
   pointer-events: none;
   z-index: -1;
 }
@@ -416,7 +416,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   position: absolute;
   inset: -3px;
   border-radius: 4px;
-  background: linear-gradient(135deg, var(--clr-accent) 0%, transparent 60%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, transparent 60%);
   z-index: -1;
   box-shadow: var(--glow);
 }
@@ -631,12 +631,12 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   filter: grayscale(0%);
 }
 
-/* Red overlay on hover */
+/* Overlay on hover */
 .gallery__item::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(232, 0, 10, 0.1) 0%, transparent 60%);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
   opacity: 0;
   transition: opacity 0.4s ease;
   pointer-events: none;
@@ -949,7 +949,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   font-size: 22vw;
   letter-spacing: -0.02em;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(232, 0, 10, 0.07);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.06);
   pointer-events: none;
   user-select: none;
   top: 50%;
@@ -966,7 +966,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   height: 460px;
   border-radius: 50%;
   background: repeating-conic-gradient(
-    rgba(232, 0, 10, 0.11) 0deg 9deg,
+    rgba(255, 255, 255, 0.07) 0deg 9deg,
     transparent 9deg 22.5deg
   );
   animation: sun-spin 22s linear infinite;
@@ -1054,14 +1054,14 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   overflow: hidden;
 }
 
-/* Ambient red glow behind can */
+/* Ambient glow behind sphere */
 .can-sticky::before {
   content: '';
   position: absolute;
   width: 500px;
   height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(232, 0, 10, 0.16) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.06) 0%, transparent 68%);
   pointer-events: none;
 }
 
@@ -1089,7 +1089,7 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   height: 240px;
   transform-style: preserve-3d;
   transform: rotateY(0deg) rotateX(20deg);
-  filter: drop-shadow(0 0 40px rgba(232, 0, 10, 0.5));
+  filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.20));
   will-change: transform;
 }
 
@@ -1097,9 +1097,9 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
 .sphere-ring {
   position: absolute;
   border-radius: 50%;
-  border: 1px solid rgba(232, 0, 10, 0.55);
-  box-shadow: 0 0 6px rgba(232, 0, 10, 0.2),
-              inset 0 0 6px rgba(232, 0, 10, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.40);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.10),
+              inset 0 0 6px rgba(255, 255, 255, 0.04);
   top: 50%;
   left: 50%;
   transform-origin: center center;
@@ -1107,10 +1107,10 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
 
 /* Bright equator ring */
 .sphere-ring--equator {
-  border-color: rgba(232, 0, 10, 0.9);
+  border-color: rgba(255, 255, 255, 0.90);
   border-width: 1.5px;
-  box-shadow: 0 0 12px rgba(232, 0, 10, 0.5),
-              0 0 24px rgba(232, 0, 10, 0.2);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.30),
+              0 0 24px rgba(255, 255, 255, 0.10);
 }
 
 /* Orbiting glow dot */
@@ -1121,8 +1121,8 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   border-radius: 50%;
   background: var(--clr-accent);
   box-shadow: 0 0 10px var(--clr-accent),
-              0 0 20px var(--clr-accent),
-              0 0 40px rgba(232, 0, 10, 0.4);
+              0 0 20px rgba(255, 255, 255, 0.5),
+              0 0 40px rgba(255, 255, 255, 0.2);
   top: 50%;
   left: 50%;
   margin: -3.5px 0 0 -3.5px;
@@ -1135,9 +1135,9 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: rgba(232, 0, 10, 0.6);
-  box-shadow: 0 0 16px rgba(232, 0, 10, 0.8),
-              0 0 32px rgba(232, 0, 10, 0.4);
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.6),
+              0 0 32px rgba(255, 255, 255, 0.2);
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -1163,4 +1163,24 @@ button { font-family: var(--ff-sans); cursor: pointer; border: none; background:
   .can-wrapper {
     transform: rotateY(0deg) rotateX(10deg) scale(0.8);
   }
+}
+
+/* Esfera preta no tema claro */
+[data-theme="light"] .can-wrapper {
+  filter: drop-shadow(0 0 40px rgba(0, 0, 0, 0.15));
+}
+[data-theme="light"] .sphere-ring {
+  border-color: rgba(0, 0, 0, 0.50);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.10), inset 0 0 6px rgba(0, 0, 0, 0.04);
+}
+[data-theme="light"] .sphere-ring--equator {
+  border-color: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.20), 0 0 24px rgba(0, 0, 0, 0.08);
+}
+[data-theme="light"] .sphere-dot {
+  box-shadow: 0 0 10px rgba(0,0,0,0.5), 0 0 20px rgba(0,0,0,0.3), 0 0 40px rgba(0,0,0,0.15);
+}
+[data-theme="light"] .sphere-core {
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.5), 0 0 32px rgba(0, 0, 0, 0.2);
 }
