@@ -4,7 +4,7 @@
 
 ## Descrição
 
-Página pessoal de apresentação desenvolvida como Projeto 01 da trilha de Frontend da IbTech. O site funciona como um cartão de visita digital: apresenta quem eu sou, minhas habilidades, uma galeria de fotos e formas de contato — tudo em uma única página responsiva com tema claro/escuro.
+Página pessoal de apresentação desenvolvida como Projeto 01 da trilha de Frontend da IbTech. O site funciona como um cartão de visita digital: apresenta quem eu sou, minhas habilidades, uma galeria de fotos e formas de contato — tudo em uma única página responsiva com tema claro/escuro, em paleta preto e branco.
 
 ## Tecnologias
 
@@ -20,7 +20,7 @@ Página pessoal de apresentação desenvolvida como Projeto 01 da trilha de Fron
 - Animações de entrada por seção (IntersectionObserver)
 - Efeito typewriter na frase de apresentação
 - Menu mobile (hambúrguer) com fechamento por Esc e clique fora
-- **Elemento criativo:** esfera 3D wireframe com rotação controlada pelo scroll + rastro de faíscas no cursor
+- **Elemento criativo:** esfera 3D wireframe com rotação controlada pelo scroll (branca no tema escuro, preta no tema claro) + rastro de faíscas no cursor
 
 ## Como rodar
 
@@ -34,9 +34,9 @@ ibtech-projeto01-antonia-/
 ├── style.css
 ├── script.js
 ├── assets/
-│   ├── avatar.jpg
-│   ├── favicon.png
-│   ├── og-image.png
-│   └── ...
+│   ├── antonia.jpeg
+│   ├── download.jpeg
+│   ├── algoritmo.jpg
+│   └── livros.jpeg
 └── README.md
 ```
