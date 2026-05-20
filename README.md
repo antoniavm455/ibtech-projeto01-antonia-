@@ -26,6 +26,10 @@ Página pessoal de apresentação desenvolvida como Projeto 01 da trilha de Fron
 
 Abrir o arquivo `index.html` no navegador. Não requer servidor ou instalação.
 
+## GitHub Pages
+
+Acesse online: https://antoniavm455.github.io/ibtech-projeto01-antonia-/
+
 ## Estrutura
 
 ```
